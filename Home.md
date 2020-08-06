@@ -8,11 +8,11 @@ We do not have a wiki, but provide these links to LaGriT Documentation.
 
 ### Quick Links
 
-- [Users Manual](pages/manual.md) 
-- [Command List](pages/commands.md) 
-- [Tutorials and Examples](tutorial/index.md)
-- [Publications](pages/publications.md)
-- [References](pages/docs/References.md)
+- [Users Manual](docs/pages/manual.md) 
+- [Command List](docs/pages/commands.md) 
+- [Tutorials and Examples](docs/pages/tutorial/index.md)
+- [Publications](docs/pages/publications.md)
+- [References](docs/pages/docs/References.md)
 
 LANL Software: LA-CC-15-069  Copyright No. C15097
 
